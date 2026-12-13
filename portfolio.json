@@ -1,0 +1,25 @@
+{
+  "cash": 500.0,
+  "positionen": {},
+  "transaktionen": [],
+  "verlauf": [
+    {
+      "zeit": "2026-12-13T20:21:01.756261+00:00",
+      "wert": 500.0
+    }
+  ],
+  "kurse": {
+    "Bitcoin": 44438.3984375,
+    "Ethereum": 1367.6099853515625
+  },
+  "stopp": false,
+  "hoch": 500.0,
+  "aktualisiert": "2026-12-13T20:21:01.756261+00:00",
+  "signale": {
+    "Apple": "Markt geschlossen / Daten alt",
+    "Microsoft": "Markt geschlossen / Daten alt",
+    "Nvidia": "Markt geschlossen / Daten alt",
+    "Bitcoin": "Beobachten - Trendfilter",
+    "Ethereum": "Beobachten - Trendfilter"
+  }
+}
