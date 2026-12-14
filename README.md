@@ -2,33 +2,34 @@
 
 **PAPER-TRADING - KEIN ECHTGELD**
 
-## Gesamtvermoegen: 496.93 EUR
-Gewinn / Verlust: -3.07 EUR
+## Gesamtvermoegen: 494.30 EUR
+Gewinn / Verlust: -5.70 EUR
 
-Rendite: -0.61 %
+Rendite: -1.14 %
 
-Guthaben: 397.65 EUR
+Guthaben: 494.30 EUR
 
-Positionen: 1
+Positionen: 0
 
-Transaktionen: 3
+Transaktionen: 4
 
 Sicherheitsstopp: False
 
-Aktualisiert: 2026-12-14T15:57:54.897196+00:00
+Aktualisiert: 2026-12-14T17:42:24.911286+00:00
 
 ## Marktuebersicht
 
 | Anlage | Letzter Kurs EUR | Status |
 |---|---:|---|
-| Apple | 314.85 | Beobachten - Trendfilter |
-| Microsoft | 406.80 | Beobachten - Trendfilter |
-| Nvidia | 119.06 | Aufwaertstrend |
-| Bitcoin | 43858.83 | Beobachten - Trendfilter |
-| Ethereum | 1363.24 | Beobachten - Trendfilter |
+| Apple | 311.40 | Beobachten - Trendfilter |
+| Microsoft | 403.45 | Beobachten - Trendfilter |
+| Nvidia | 116.50 | Dynamischer Stop-Loss |
+| Bitcoin | 43438.94 | Beobachten - Trendfilter |
+| Ethereum | 1342.62 | Beobachten - Trendfilter |
 
 ## Letzte Transaktionen
 
+- 2026-12-14T17:42:24.911286+00:00 - VERKAUF Nvidia - 96.65 EUR
 - 2026-12-14T09:52:31.526261+00:00 - KAUF Nvidia - 99.54 EUR
 - 2026-12-14T09:52:31.526261+00:00 - VERKAUF Ethereum - 98.19 EUR
 - 2026-12-14T07:08:17.290590+00:00 - KAUF Ethereum - 100.0 EUR
