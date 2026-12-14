@@ -30,15 +30,19 @@
     {
       "zeit": "2026-12-14T02:58:22.214809+00:00",
       "wert": 500.0
+    },
+    {
+      "zeit": "2026-12-14T04:53:07.979752+00:00",
+      "wert": 500.0
     }
   ],
   "kurse": {
-    "Bitcoin": 44339.71875,
-    "Ethereum": 1377.25
+    "Bitcoin": 43739.05859375,
+    "Ethereum": 1361.4599609375
   },
   "stopp": false,
   "hoch": 500.0,
-  "aktualisiert": "2026-12-14T02:58:22.214809+00:00",
+  "aktualisiert": "2026-12-14T04:53:07.979752+00:00",
   "signale": {
     "Apple": "Markt geschlossen / Daten alt",
     "Microsoft": "Markt geschlossen / Daten alt",
