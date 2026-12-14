@@ -2,20 +2,20 @@
 
 **PAPER-TRADING - KEIN ECHTGELD**
 
-## Gesamtvermoegen: 500.00 EUR
-Gewinn / Verlust: +0.00 EUR
+## Gesamtvermoegen: 499.50 EUR
+Gewinn / Verlust: -0.50 EUR
 
-Rendite: +0.00 %
+Rendite: -0.10 %
 
-Guthaben: 500.00 EUR
+Guthaben: 399.50 EUR
 
-Positionen: 0
+Positionen: 1
 
-Transaktionen: 0
+Transaktionen: 1
 
 Sicherheitsstopp: False
 
-Aktualisiert: 2026-12-14T04:53:07.979752+00:00
+Aktualisiert: 2026-12-14T07:08:17.290590+00:00
 
 ## Marktuebersicht
 
@@ -24,11 +24,12 @@ Aktualisiert: 2026-12-14T04:53:07.979752+00:00
 | Apple | - | Markt geschlossen / Daten alt |
 | Microsoft | - | Markt geschlossen / Daten alt |
 | Nvidia | - | Markt geschlossen / Daten alt |
-| Bitcoin | 43739.06 | Beobachten - Trendfilter |
-| Ethereum | 1361.46 | Beobachten - Trendfilter |
+| Bitcoin | 44015.63 | Beobachten - Trendfilter |
+| Ethereum | 1375.88 | Virtuell gekauft |
 
 ## Letzte Transaktionen
 
+- 2026-12-14T07:08:17.290590+00:00 - KAUF Ethereum - 100.0 EUR
 
 Kurse koennen verzoegert oder veraltet sein.
 Keine Verbindung zu Bitpanda.
