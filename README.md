@@ -2,33 +2,34 @@
 
 **PAPER-TRADING - KEIN ECHTGELD**
 
-## Gesamtvermoegen: 486.90 EUR
-Gewinn / Verlust: -13.10 EUR
+## Gesamtvermoegen: 486.41 EUR
+Gewinn / Verlust: -13.59 EUR
 
-Rendite: -2.62 %
+Rendite: -2.72 %
 
-Guthaben: 486.90 EUR
+Guthaben: 389.03 EUR
 
-Positionen: 0
+Positionen: 1
 
-Transaktionen: 10
+Transaktionen: 11
 
 Sicherheitsstopp: False
 
-Aktualisiert: 2026-12-16T19:06:59.493712+00:00
+Aktualisiert: 2026-12-16T19:45:39.163100+00:00
 
 ## Marktuebersicht
 
 | Anlage | Letzter Kurs EUR | Status |
 |---|---:|---|
-| Apple | 306.85 | Beobachten - Trendfilter |
-| Microsoft | 397.30 | Beobachten - Trendfilter |
-| Nvidia | 115.00 | Beobachten - Trendfilter |
-| Bitcoin | 40674.86 | Beobachten - Trendfilter |
-| Ethereum | 1257.90 | Beobachten - Trendfilter |
+| Apple | 306.85 | Markt geschlossen / Daten alt |
+| Microsoft | 397.30 | Markt geschlossen / Daten alt |
+| Nvidia | 114.74 | Virtuell gekauft |
+| Bitcoin | 40872.20 | Beobachten - Trendfilter |
+| Ethereum | 1261.58 | Beobachten - Trendfilter |
 
 ## Letzte Transaktionen
 
+- 2026-12-16T19:45:39.163100+00:00 - KAUF Nvidia - 97.38 EUR
 - 2026-12-16T07:27:57.309454+00:00 - VERKAUF Ethereum - 96.22 EUR
 - 2026-12-16T04:05:37.698365+00:00 - KAUF Ethereum - 97.79 EUR
 - 2026-12-16T01:51:25.642618+00:00 - VERKAUF Ethereum - 96.44 EUR
@@ -38,7 +39,6 @@ Aktualisiert: 2026-12-16T19:06:59.493712+00:00
 - 2026-12-14T17:42:24.911286+00:00 - VERKAUF Nvidia - 96.65 EUR
 - 2026-12-14T09:52:31.526261+00:00 - KAUF Nvidia - 99.54 EUR
 - 2026-12-14T09:52:31.526261+00:00 - VERKAUF Ethereum - 98.19 EUR
-- 2026-12-14T07:08:17.290590+00:00 - KAUF Ethereum - 100.0 EUR
 
 Kurse koennen verzoegert oder veraltet sein.
 Keine Verbindung zu Bitpanda.
