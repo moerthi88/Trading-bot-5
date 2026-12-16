@@ -15,17 +15,17 @@ Transaktionen: 10
 
 Sicherheitsstopp: False
 
-Aktualisiert: 2026-12-16T17:23:06.733009+00:00
+Aktualisiert: 2026-12-16T18:10:31.035703+00:00
 
 ## Marktuebersicht
 
 | Anlage | Letzter Kurs EUR | Status |
 |---|---:|---|
-| Apple | 303.90 | Beobachten - Trendfilter |
-| Microsoft | 398.00 | Beobachten - Trendfilter |
-| Nvidia | 111.96 | Beobachten - Trendfilter |
-| Bitcoin | 40227.98 | Beobachten - Trendfilter |
-| Ethereum | 1232.54 | Beobachten - Trendfilter |
+| Apple | 305.35 | Beobachten - Trendfilter |
+| Microsoft | 398.00 | Markt geschlossen / Daten alt |
+| Nvidia | 112.52 | Beobachten - Trendfilter |
+| Bitcoin | 40000.00 | Beobachten - Trendfilter |
+| Ethereum | 1232.89 | Beobachten - Trendfilter |
 
 ## Letzte Transaktionen
 
