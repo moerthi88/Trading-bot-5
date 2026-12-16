@@ -2,20 +2,20 @@
 
 **PAPER-TRADING - KEIN ECHTGELD**
 
-## Gesamtvermoegen: 488.96 EUR
-Gewinn / Verlust: -11.04 EUR
+## Gesamtvermoegen: 488.47 EUR
+Gewinn / Verlust: -11.53 EUR
 
-Rendite: -2.21 %
+Rendite: -2.31 %
 
-Guthaben: 488.96 EUR
+Guthaben: 390.68 EUR
 
-Positionen: 0
+Positionen: 1
 
-Transaktionen: 8
+Transaktionen: 9
 
 Sicherheitsstopp: False
 
-Aktualisiert: 2026-12-16T03:19:37.884024+00:00
+Aktualisiert: 2026-12-16T04:05:37.698365+00:00
 
 ## Marktuebersicht
 
@@ -24,11 +24,12 @@ Aktualisiert: 2026-12-16T03:19:37.884024+00:00
 | Apple | 305.65 | Markt geschlossen / Daten alt |
 | Microsoft | 394.00 | Markt geschlossen / Daten alt |
 | Nvidia | 111.44 | Markt geschlossen / Daten alt |
-| Bitcoin | 41688.50 | Beobachten - Trendfilter |
-| Ethereum | 1302.22 | Beobachten - Trendfilter |
+| Bitcoin | 41669.80 | Beobachten - Trendfilter |
+| Ethereum | 1304.59 | Virtuell gekauft |
 
 ## Letzte Transaktionen
 
+- 2026-12-16T04:05:37.698365+00:00 - KAUF Ethereum - 97.79 EUR
 - 2026-12-16T01:51:25.642618+00:00 - VERKAUF Ethereum - 96.44 EUR
 - 2026-12-15T23:22:29.210906+00:00 - VERKAUF Bitcoin - 96.73 EUR
 - 2026-12-15T20:50:45.579345+00:00 - KAUF Bitcoin - 98.67 EUR
