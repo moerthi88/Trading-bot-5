@@ -15,7 +15,7 @@ Transaktionen: 11
 
 Sicherheitsstopp: False
 
-Aktualisiert: 2026-12-16T23:53:19.977494+00:00
+Aktualisiert: 2026-12-17T00:58:39.127668+00:00
 
 ## Marktuebersicht
 
@@ -24,8 +24,8 @@ Aktualisiert: 2026-12-16T23:53:19.977494+00:00
 | Apple | 306.85 | Markt geschlossen / Daten alt |
 | Microsoft | 397.30 | Markt geschlossen / Daten alt |
 | Nvidia | 115.94 | Markt geschlossen / Daten alt |
-| Bitcoin | 41157.55 | Aufwaertstrend |
-| Ethereum | 1268.65 | Aufwaertstrend |
+| Bitcoin | 41607.49 | Aufwaertstrend |
+| Ethereum | 1285.45 | Beobachten - Trendfilter |
 
 ## Letzte Transaktionen
 
