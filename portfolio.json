@@ -1,10 +1,20 @@
 {
-  "cash": 395.23898550775266,
+  "cash": 197.25532611188038,
   "positionen": {
     "Microsoft": {
       "menge": 0.24074318093346597,
       "einstieg": 410.95001220703125,
-      "stop": 402.73101196289065
+      "stop": 411.3571450369699
+    },
+    "Apple": {
+      "menge": 0.32128455150067464,
+      "einstieg": 308.04998779296875,
+      "stop": 301.88898803710936
+    },
+    "Nvidia": {
+      "menge": 0.7733272502815327,
+      "einstieg": 126.76000213623047,
+      "stop": 124.22480209350586
     }
   },
   "transaktionen": [
@@ -142,6 +152,22 @@
       "aktion": "KAUF",
       "kurs": 410.95001220703125,
       "betrag": 98.93,
+      "grund": "Aufwaertstrend"
+    },
+    {
+      "zeit": "2026-12-18T09:50:23.120527+00:00",
+      "anlage": "Apple",
+      "aktion": "KAUF",
+      "kurs": 308.04998779296875,
+      "betrag": 98.97,
+      "grund": "Aufwaertstrend"
+    },
+    {
+      "zeit": "2026-12-18T09:50:23.120527+00:00",
+      "anlage": "Nvidia",
+      "aktion": "KAUF",
+      "kurs": 126.76000213623047,
+      "betrag": 98.03,
       "grund": "Aufwaertstrend"
     }
   ],
@@ -553,22 +579,26 @@
     {
       "zeit": "2026-12-18T08:55:18.140924+00:00",
       "wert": 494.17
+    },
+    {
+      "zeit": "2026-12-18T09:50:23.120527+00:00",
+      "wert": 493.87
     }
   ],
   "kurse": {
-    "Bitcoin": 41568.9296875,
-    "Ethereum": 1333.280029296875,
-    "Apple": 308.54998779296875,
-    "Microsoft": 410.95001220703125,
-    "Nvidia": 125.80000305175781
+    "Bitcoin": 41536.30078125,
+    "Ethereum": 1332.6400146484375,
+    "Apple": 308.04998779296875,
+    "Microsoft": 413.79998779296875,
+    "Nvidia": 126.76000213623047
   },
   "stopp": false,
   "hoch": 503.99612709181633,
-  "aktualisiert": "2026-12-18T08:55:18.140924+00:00",
+  "aktualisiert": "2026-12-18T09:50:23.120527+00:00",
   "signale": {
-    "Apple": "Aufwaertstrend",
-    "Microsoft": "Markt geschlossen / Daten alt",
-    "Nvidia": "Beobachten - Trendfilter",
+    "Apple": "Virtuell gekauft",
+    "Microsoft": "Aufwaertstrend",
+    "Nvidia": "Virtuell gekauft",
     "Bitcoin": "Beobachten - Trendfilter",
     "Ethereum": "Beobachten - Trendfilter"
   }
