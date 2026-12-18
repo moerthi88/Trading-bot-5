@@ -2,10 +2,10 @@
 
 **PAPER-TRADING - KEIN ECHTGELD**
 
-## Gesamtvermoegen: 493.87 EUR
-Gewinn / Verlust: -6.13 EUR
+## Gesamtvermoegen: 493.47 EUR
+Gewinn / Verlust: -6.53 EUR
 
-Rendite: -1.23 %
+Rendite: -1.31 %
 
 Guthaben: 197.26 EUR
 
@@ -15,17 +15,17 @@ Transaktionen: 19
 
 Sicherheitsstopp: False
 
-Aktualisiert: 2026-12-18T09:50:23.120527+00:00
+Aktualisiert: 2026-12-18T10:29:31.199239+00:00
 
 ## Marktuebersicht
 
 | Anlage | Letzter Kurs EUR | Status |
 |---|---:|---|
-| Apple | 308.05 | Virtuell gekauft |
-| Microsoft | 413.80 | Aufwaertstrend |
-| Nvidia | 126.76 | Virtuell gekauft |
-| Bitcoin | 41536.30 | Beobachten - Trendfilter |
-| Ethereum | 1332.64 | Beobachten - Trendfilter |
+| Apple | 307.65 | Aufwaertstrend |
+| Microsoft | 414.00 | Aufwaertstrend |
+| Nvidia | 126.34 | Beobachten - Trendfilter |
+| Bitcoin | 41301.24 | Beobachten - Trendfilter |
+| Ethereum | 1328.56 | Beobachten - Trendfilter |
 
 ## Letzte Transaktionen
 

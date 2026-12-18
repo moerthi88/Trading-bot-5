@@ -4,12 +4,12 @@
     "Microsoft": {
       "menge": 0.24074318093346597,
       "einstieg": 410.95001220703125,
-      "stop": 411.3571450369699
+      "stop": 411.49286106654574
     },
     "Apple": {
       "menge": 0.32128455150067464,
       "einstieg": 308.04998779296875,
-      "stop": 301.88898803710936
+      "stop": 305.48571341378346
     },
     "Nvidia": {
       "menge": 0.7733272502815327,
@@ -583,22 +583,26 @@
     {
       "zeit": "2026-12-18T09:50:23.120527+00:00",
       "wert": 493.87
+    },
+    {
+      "zeit": "2026-12-18T10:29:31.199239+00:00",
+      "wert": 493.47
     }
   ],
   "kurse": {
-    "Bitcoin": 41536.30078125,
-    "Ethereum": 1332.6400146484375,
-    "Apple": 308.04998779296875,
-    "Microsoft": 413.79998779296875,
-    "Nvidia": 126.76000213623047
+    "Bitcoin": 41301.23828125,
+    "Ethereum": 1328.56005859375,
+    "Apple": 307.6499938964844,
+    "Microsoft": 414.0,
+    "Nvidia": 126.33999633789062
   },
   "stopp": false,
   "hoch": 503.99612709181633,
-  "aktualisiert": "2026-12-18T09:50:23.120527+00:00",
+  "aktualisiert": "2026-12-18T10:29:31.199239+00:00",
   "signale": {
-    "Apple": "Virtuell gekauft",
+    "Apple": "Aufwaertstrend",
     "Microsoft": "Aufwaertstrend",
-    "Nvidia": "Virtuell gekauft",
+    "Nvidia": "Beobachten - Trendfilter",
     "Bitcoin": "Beobachten - Trendfilter",
     "Ethereum": "Beobachten - Trendfilter"
   }
