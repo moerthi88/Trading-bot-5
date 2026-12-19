@@ -770,6 +770,10 @@
     {
       "zeit": "2026-12-19T16:56:33.052273+00:00",
       "wert": 504.97
+    },
+    {
+      "zeit": "2026-12-19T17:33:15.885485+00:00",
+      "wert": 504.97
     }
   ],
   "kurse": {
@@ -781,7 +785,7 @@
   },
   "stopp": false,
   "hoch": 506.94277062616277,
-  "aktualisiert": "2026-12-19T16:56:33.052273+00:00",
+  "aktualisiert": "2026-12-19T17:33:15.885485+00:00",
   "signale": {
     "Apple": "Markt geschlossen / Daten alt",
     "Microsoft": "Markt geschlossen / Daten alt",
