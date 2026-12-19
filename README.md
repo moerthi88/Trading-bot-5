@@ -15,7 +15,7 @@ Transaktionen: 22
 
 Sicherheitsstopp: False
 
-Aktualisiert: 2026-12-19T17:33:15.885485+00:00
+Aktualisiert: 2026-12-19T18:00:44.838609+00:00
 
 ## Marktuebersicht
 
