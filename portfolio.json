@@ -1,6 +1,17 @@
 {
-  "cash": 502.8294950805041,
-  "positionen": {},
+  "cash": 300.79310678665263,
+  "positionen": {
+    "Bitcoin": {
+      "menge": 0.002305416753584479,
+      "einstieg": 43621.5703125,
+      "stop": 42749.13890625
+    },
+    "Ethereum": {
+      "menge": 0.07090002337126657,
+      "einstieg": 1417.0,
+      "stop": 1388.66
+    }
+  },
   "transaktionen": [
     {
       "zeit": "2026-12-14T07:08:17.290590+00:00",
@@ -257,6 +268,22 @@
       "kurs": 42040.9609375,
       "betrag": 98.58,
       "grund": "Dynamischer Stop-Loss"
+    },
+    {
+      "zeit": "2026-12-22T20:51:38.151188+00:00",
+      "anlage": "Bitcoin",
+      "aktion": "KAUF",
+      "kurs": 43621.5703125,
+      "betrag": 100.57,
+      "grund": "Aufwaertstrend"
+    },
+    {
+      "zeit": "2026-12-22T20:51:38.151188+00:00",
+      "anlage": "Ethereum",
+      "aktion": "KAUF",
+      "kurs": 1417.0,
+      "betrag": 100.47,
+      "grund": "Aufwaertstrend"
     }
   ],
   "verlauf": [
@@ -1195,23 +1222,27 @@
     {
       "zeit": "2026-12-22T20:06:25.690944+00:00",
       "wert": 502.83
+    },
+    {
+      "zeit": "2026-12-22T20:51:38.151188+00:00",
+      "wert": 501.82
     }
   ],
   "kurse": {
-    "Bitcoin": 42415.3203125,
-    "Ethereum": 1383.760009765625,
-    "Apple": 319.20001220703125,
-    "Microsoft": 428.3500061035156,
+    "Bitcoin": 43621.5703125,
+    "Ethereum": 1417.0,
+    "Apple": 319.25,
+    "Microsoft": 426.8999938964844,
     "Nvidia": 126.5
   },
   "stopp": false,
   "hoch": 509.55757273783433,
-  "aktualisiert": "2026-12-22T20:06:25.690944+00:00",
+  "aktualisiert": "2026-12-22T20:51:38.151188+00:00",
   "signale": {
     "Apple": "Beobachten - Trendfilter",
-    "Microsoft": "Markt geschlossen / Daten alt",
-    "Nvidia": "Beobachten - Trendfilter",
-    "Bitcoin": "Beobachten - Trendfilter",
-    "Ethereum": "Beobachten - Trendfilter"
+    "Microsoft": "Beobachten - Trendfilter",
+    "Nvidia": "Markt geschlossen / Daten alt",
+    "Bitcoin": "Virtuell gekauft",
+    "Ethereum": "Virtuell gekauft"
   }
 }
