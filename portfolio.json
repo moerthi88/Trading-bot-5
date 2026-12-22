@@ -1,17 +1,6 @@
 {
-  "cash": 304.2723204060924,
-  "positionen": {
-    "Microsoft": {
-      "menge": 0.23541441505899896,
-      "einstieg": 431.6000061035156,
-      "stop": 429.23927307128906
-    },
-    "Bitcoin": {
-      "menge": 0.0023567510765357294,
-      "einstieg": 42473.94140625,
-      "stop": 42045.62444196428
-    }
-  },
+  "cash": 502.8294950805041,
+  "positionen": {},
   "transaktionen": [
     {
       "zeit": "2026-12-14T07:08:17.290590+00:00",
@@ -251,6 +240,22 @@
       "aktion": "VERKAUF",
       "kurs": 320.3999938964844,
       "betrag": 101.77,
+      "grund": "Dynamischer Stop-Loss"
+    },
+    {
+      "zeit": "2026-12-22T18:17:14.621371+00:00",
+      "anlage": "Microsoft",
+      "aktion": "VERKAUF",
+      "kurs": 426.79998779296875,
+      "betrag": 99.97,
+      "grund": "Dynamischer Stop-Loss"
+    },
+    {
+      "zeit": "2026-12-22T18:17:14.621371+00:00",
+      "anlage": "Bitcoin",
+      "aktion": "VERKAUF",
+      "kurs": 42040.9609375,
+      "betrag": 98.58,
       "grund": "Dynamischer Stop-Loss"
     }
   ],
@@ -1178,23 +1183,27 @@
     {
       "zeit": "2026-12-22T17:23:15.264946+00:00",
       "wert": 504.8
+    },
+    {
+      "zeit": "2026-12-22T18:17:14.621371+00:00",
+      "wert": 502.83
     }
   ],
   "kurse": {
-    "Bitcoin": 42201.078125,
-    "Ethereum": 1370.1099853515625,
-    "Apple": 320.3999938964844,
-    "Microsoft": 429.3500061035156,
-    "Nvidia": 125.68000030517578
+    "Bitcoin": 42040.9609375,
+    "Ethereum": 1363.4000244140625,
+    "Apple": 318.70001220703125,
+    "Microsoft": 426.79998779296875,
+    "Nvidia": 125.83999633789062
   },
   "stopp": false,
   "hoch": 509.55757273783433,
-  "aktualisiert": "2026-12-22T17:23:15.264946+00:00",
+  "aktualisiert": "2026-12-22T18:17:14.621371+00:00",
   "signale": {
-    "Apple": "Markt geschlossen / Daten alt",
-    "Microsoft": "Markt geschlossen / Daten alt",
+    "Apple": "Beobachten - Trendfilter",
+    "Microsoft": "Dynamischer Stop-Loss",
     "Nvidia": "Beobachten - Trendfilter",
-    "Bitcoin": "Beobachten - Trendfilter",
+    "Bitcoin": "Dynamischer Stop-Loss",
     "Ethereum": "Beobachten - Trendfilter"
   }
 }
