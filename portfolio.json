@@ -4,7 +4,7 @@
     "Bitcoin": {
       "menge": 0.0022733226898665427,
       "einstieg": 44144.6015625,
-      "stop": 43932.68833705357
+      "stop": 43942.843470982145
     },
     "Ethereum": {
       "menge": 0.07035655488133674,
@@ -1339,23 +1339,27 @@
     {
       "zeit": "2026-12-23T12:01:42.019246+00:00",
       "wert": 500.25
+    },
+    {
+      "zeit": "2026-12-23T12:58:31.772654+00:00",
+      "wert": 500.96
     }
   ],
   "kurse": {
-    "Bitcoin": 44168.8984375,
-    "Ethereum": 1421.4000244140625,
-    "Apple": 319.25,
+    "Bitcoin": 44319.01953125,
+    "Ethereum": 1426.6400146484375,
+    "Apple": 320.25,
     "Microsoft": 430.3500061035156,
-    "Nvidia": 127.0
+    "Nvidia": 126.95999908447266
   },
   "stopp": false,
   "hoch": 509.55757273783433,
-  "aktualisiert": "2026-12-23T12:01:42.019246+00:00",
+  "aktualisiert": "2026-12-23T12:58:31.772654+00:00",
   "signale": {
-    "Apple": "Markt geschlossen / Daten alt",
-    "Microsoft": "Aufwaertstrend",
+    "Apple": "Aufwaertstrend",
+    "Microsoft": "Markt geschlossen / Daten alt",
     "Nvidia": "Beobachten - Trendfilter",
-    "Bitcoin": "Beobachten - Trendfilter",
-    "Ethereum": "Beobachten - Trendfilter"
+    "Bitcoin": "Aufwaertstrend",
+    "Ethereum": "Aufwaertstrend"
   }
 }
