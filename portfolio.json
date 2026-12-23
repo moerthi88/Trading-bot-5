@@ -1,6 +1,17 @@
 {
-  "cash": 501.77462183574636,
-  "positionen": {},
+  "cash": 300.1620805567653,
+  "positionen": {
+    "Bitcoin": {
+      "menge": 0.0022733226898665427,
+      "einstieg": 44144.6015625,
+      "stop": 43176.546595982145
+    },
+    "Ethereum": {
+      "menge": 0.07035655488133674,
+      "einstieg": 1424.949951171875,
+      "stop": 1396.4509521484374
+    }
+  },
   "transaktionen": [
     {
       "zeit": "2026-12-14T07:08:17.290590+00:00",
@@ -289,6 +300,22 @@
       "kurs": 43855.41015625,
       "betrag": 100.6,
       "grund": "Dynamischer Stop-Loss"
+    },
+    {
+      "zeit": "2026-12-23T03:23:11.214348+00:00",
+      "anlage": "Bitcoin",
+      "aktion": "KAUF",
+      "kurs": 44144.6015625,
+      "betrag": 100.35,
+      "grund": "Aufwaertstrend"
+    },
+    {
+      "zeit": "2026-12-23T03:23:11.214348+00:00",
+      "anlage": "Ethereum",
+      "aktion": "KAUF",
+      "kurs": 1424.949951171875,
+      "betrag": 100.25,
+      "grund": "Aufwaertstrend"
     }
   ],
   "verlauf": [
@@ -1259,23 +1286,27 @@
     {
       "zeit": "2026-12-23T02:27:27.794101+00:00",
       "wert": 501.77
+    },
+    {
+      "zeit": "2026-12-23T03:23:11.214348+00:00",
+      "wert": 500.77
     }
   ],
   "kurse": {
-    "Bitcoin": 43855.41015625,
-    "Ethereum": 1412.9200439453125,
+    "Bitcoin": 44144.6015625,
+    "Ethereum": 1424.949951171875,
     "Apple": 319.25,
     "Microsoft": 426.8999938964844,
     "Nvidia": 126.5
   },
   "stopp": false,
   "hoch": 509.55757273783433,
-  "aktualisiert": "2026-12-23T02:27:27.794101+00:00",
+  "aktualisiert": "2026-12-23T03:23:11.214348+00:00",
   "signale": {
     "Apple": "Markt geschlossen / Daten alt",
     "Microsoft": "Markt geschlossen / Daten alt",
     "Nvidia": "Markt geschlossen / Daten alt",
-    "Bitcoin": "Dynamischer Stop-Loss",
-    "Ethereum": "Beobachten - Trendfilter"
+    "Bitcoin": "Virtuell gekauft",
+    "Ethereum": "Virtuell gekauft"
   }
 }
