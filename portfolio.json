@@ -1,16 +1,6 @@
 {
-  "cash": 200.16964992658959,
+  "cash": 398.3858058034819,
   "positionen": {
-    "Bitcoin": {
-      "menge": 0.0022733226898665427,
-      "einstieg": 44144.6015625,
-      "stop": 43942.843470982145
-    },
-    "Ethereum": {
-      "menge": 0.07035655488133674,
-      "einstieg": 1424.949951171875,
-      "stop": 1415.0864083426338
-    },
     "Microsoft": {
       "menge": 0.2315990559528694,
       "einstieg": 429.6000061035156,
@@ -329,6 +319,22 @@
       "kurs": 429.6000061035156,
       "betrag": 99.49,
       "grund": "Aufwaertstrend"
+    },
+    {
+      "zeit": "2026-12-23T14:01:46.668913+00:00",
+      "anlage": "Bitcoin",
+      "aktion": "VERKAUF",
+      "kurs": 43904.75,
+      "betrag": 99.31,
+      "grund": "Dynamischer Stop-Loss"
+    },
+    {
+      "zeit": "2026-12-23T14:01:46.668913+00:00",
+      "anlage": "Ethereum",
+      "aktion": "VERKAUF",
+      "kurs": 1412.8399658203125,
+      "betrag": 98.91,
+      "grund": "Dynamischer Stop-Loss"
     }
   ],
   "verlauf": [
@@ -1343,23 +1349,27 @@
     {
       "zeit": "2026-12-23T12:58:31.772654+00:00",
       "wert": 500.96
+    },
+    {
+      "zeit": "2026-12-23T14:01:46.668913+00:00",
+      "wert": 497.88
     }
   ],
   "kurse": {
-    "Bitcoin": 44319.01953125,
-    "Ethereum": 1426.6400146484375,
+    "Bitcoin": 43904.75,
+    "Ethereum": 1412.8399658203125,
     "Apple": 320.25,
-    "Microsoft": 430.3500061035156,
-    "Nvidia": 126.95999908447266
+    "Microsoft": 429.6000061035156,
+    "Nvidia": 126.23999786376953
   },
   "stopp": false,
   "hoch": 509.55757273783433,
-  "aktualisiert": "2026-12-23T12:58:31.772654+00:00",
+  "aktualisiert": "2026-12-23T14:01:46.668913+00:00",
   "signale": {
-    "Apple": "Aufwaertstrend",
-    "Microsoft": "Markt geschlossen / Daten alt",
+    "Apple": "Markt geschlossen / Daten alt",
+    "Microsoft": "Beobachten - Trendfilter",
     "Nvidia": "Beobachten - Trendfilter",
-    "Bitcoin": "Aufwaertstrend",
-    "Ethereum": "Aufwaertstrend"
+    "Bitcoin": "Dynamischer Stop-Loss",
+    "Ethereum": "Dynamischer Stop-Loss"
   }
 }
