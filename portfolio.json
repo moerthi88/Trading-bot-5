@@ -1,10 +1,10 @@
 {
-  "cash": 398.3858058034819,
+  "cash": 397.17909320389634,
   "positionen": {
-    "Microsoft": {
-      "menge": 0.2315990559528694,
-      "einstieg": 429.6000061035156,
-      "stop": 428.6678553989955
+    "Apple": {
+      "menge": 0.3100063714549547,
+      "einstieg": 320.70001220703125,
+      "stop": 314.2860119628906
     }
   },
   "transaktionen": [
@@ -335,6 +335,22 @@
       "kurs": 1412.8399658203125,
       "betrag": 98.91,
       "grund": "Dynamischer Stop-Loss"
+    },
+    {
+      "zeit": "2026-12-23T14:56:07.774565+00:00",
+      "anlage": "Microsoft",
+      "aktion": "VERKAUF",
+      "kurs": 428.3500061035156,
+      "betrag": 98.71,
+      "grund": "Dynamischer Stop-Loss"
+    },
+    {
+      "zeit": "2026-12-23T14:56:07.774565+00:00",
+      "anlage": "Apple",
+      "aktion": "KAUF",
+      "kurs": 320.70001220703125,
+      "betrag": 99.42,
+      "grund": "Aufwaertstrend"
     }
   ],
   "verlauf": [
@@ -1353,23 +1369,27 @@
     {
       "zeit": "2026-12-23T14:01:46.668913+00:00",
       "wert": 497.88
+    },
+    {
+      "zeit": "2026-12-23T14:56:07.774565+00:00",
+      "wert": 496.6
     }
   ],
   "kurse": {
-    "Bitcoin": 43904.75,
-    "Ethereum": 1412.8399658203125,
-    "Apple": 320.25,
-    "Microsoft": 429.6000061035156,
-    "Nvidia": 126.23999786376953
+    "Bitcoin": 43650.16015625,
+    "Ethereum": 1400.1800537109375,
+    "Apple": 320.70001220703125,
+    "Microsoft": 428.3500061035156,
+    "Nvidia": 126.95999908447266
   },
   "stopp": false,
   "hoch": 509.55757273783433,
-  "aktualisiert": "2026-12-23T14:01:46.668913+00:00",
+  "aktualisiert": "2026-12-23T14:56:07.774565+00:00",
   "signale": {
-    "Apple": "Markt geschlossen / Daten alt",
-    "Microsoft": "Beobachten - Trendfilter",
+    "Apple": "Virtuell gekauft",
+    "Microsoft": "Dynamischer Stop-Loss",
     "Nvidia": "Beobachten - Trendfilter",
-    "Bitcoin": "Dynamischer Stop-Loss",
-    "Ethereum": "Dynamischer Stop-Loss"
+    "Bitcoin": "Beobachten - Trendfilter",
+    "Ethereum": "Beobachten - Trendfilter"
   }
 }
