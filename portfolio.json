@@ -14,7 +14,7 @@
     "Microsoft": {
       "menge": 0.2315990559528694,
       "einstieg": 429.6000061035156,
-      "stop": 426.9714115687779
+      "stop": 428.0499790736607
     }
   },
   "transaktionen": [
@@ -1327,23 +1327,27 @@
     {
       "zeit": "2026-12-23T09:36:12.875430+00:00",
       "wert": 499.75
+    },
+    {
+      "zeit": "2026-12-23T10:29:11.932680+00:00",
+      "wert": 500.37
     }
   ],
   "kurse": {
-    "Bitcoin": 44093.2109375,
-    "Ethereum": 1419.77001953125,
+    "Bitcoin": 44246.921875,
+    "Ethereum": 1421.72998046875,
     "Apple": 319.25,
-    "Microsoft": 429.3999938964844,
-    "Nvidia": 126.76000213623047
+    "Microsoft": 430.0,
+    "Nvidia": 127.55999755859375
   },
   "stopp": false,
   "hoch": 509.55757273783433,
-  "aktualisiert": "2026-12-23T09:36:12.875430+00:00",
+  "aktualisiert": "2026-12-23T10:29:11.932680+00:00",
   "signale": {
     "Apple": "Markt geschlossen / Daten alt",
     "Microsoft": "Aufwaertstrend",
     "Nvidia": "Beobachten - Trendfilter",
-    "Bitcoin": "Beobachten - Trendfilter",
+    "Bitcoin": "Aufwaertstrend",
     "Ethereum": "Beobachten - Trendfilter"
   }
 }
