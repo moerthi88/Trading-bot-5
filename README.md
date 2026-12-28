@@ -2,33 +2,34 @@
 
 **PAPER-TRADING - KEIN ECHTGELD**
 
-## Gesamtvermoegen: 498.45 EUR
-Gewinn / Verlust: -1.55 EUR
+## Gesamtvermoegen: 498.38 EUR
+Gewinn / Verlust: -1.62 EUR
 
-Rendite: -0.31 %
+Rendite: -0.32 %
 
-Guthaben: 297.88 EUR
+Guthaben: 199.06 EUR
 
-Positionen: 2
+Positionen: 3
 
-Transaktionen: 48
+Transaktionen: 49
 
 Sicherheitsstopp: False
 
-Aktualisiert: 2026-12-28T19:16:34.494322+00:00
+Aktualisiert: 2026-12-28T20:02:03.338848+00:00
 
 ## Marktuebersicht
 
 | Anlage | Letzter Kurs EUR | Status |
 |---|---:|---|
-| Apple | 322.95 | Beobachten - Trendfilter |
-| Microsoft | 435.95 | Aufwaertstrend |
-| Nvidia | 131.70 | Aufwaertstrend |
-| Bitcoin | 45387.71 | Beobachten - Trendfilter |
-| Ethereum | 1444.06 | Beobachten - Trendfilter |
+| Apple | 322.75 | Beobachten - Trendfilter |
+| Microsoft | 435.45 | Aufwaertstrend |
+| Nvidia | 132.40 | Aufwaertstrend |
+| Bitcoin | 45497.23 | Virtuell gekauft |
+| Ethereum | 1450.96 | Beobachten - Trendfilter |
 
 ## Letzte Transaktionen
 
+- 2026-12-28T20:02:03.338848+00:00 - KAUF Bitcoin - 98.33 EUR
 - 2026-12-28T15:33:29.732684+00:00 - VERKAUF Apple - 99.45 EUR
 - 2026-12-28T10:39:17.271486+00:00 - KAUF Nvidia - 98.3 EUR
 - 2026-12-28T08:29:43.549899+00:00 - KAUF Microsoft - 99.62 EUR
@@ -38,7 +39,6 @@ Aktualisiert: 2026-12-28T19:16:34.494322+00:00
 - 2026-12-23T14:56:07.774565+00:00 - VERKAUF Microsoft - 98.71 EUR
 - 2026-12-23T14:01:46.668913+00:00 - VERKAUF Ethereum - 98.91 EUR
 - 2026-12-23T14:01:46.668913+00:00 - VERKAUF Bitcoin - 99.31 EUR
-- 2026-12-23T07:46:00.842177+00:00 - KAUF Microsoft - 99.49 EUR
 
 Kurse koennen verzoegert oder veraltet sein.
 Keine Verbindung zu Bitpanda.
