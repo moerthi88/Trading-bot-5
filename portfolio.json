@@ -1,17 +1,6 @@
 {
-  "cash": 296.9242990946408,
-  "positionen": {
-    "Microsoft": {
-      "menge": 0.23036261128520621,
-      "einstieg": 432.45001220703125,
-      "stop": 434.6321498325893
-    },
-    "Nvidia": {
-      "menge": 0.7603958059878281,
-      "einstieg": 129.27999877929688,
-      "stop": 133.091429574149
-    }
-  },
+  "cash": 497.0108543854743,
+  "positionen": {},
   "transaktionen": [
     {
       "zeit": "2026-12-14T07:08:17.290590+00:00",
@@ -411,6 +400,22 @@
       "aktion": "VERKAUF",
       "kurs": 45509.19140625,
       "betrag": 97.87,
+      "grund": "Dynamischer Stop-Loss"
+    },
+    {
+      "zeit": "2026-12-29T10:54:23.569746+00:00",
+      "anlage": "Microsoft",
+      "aktion": "VERKAUF",
+      "kurs": 434.45001220703125,
+      "betrag": 99.58,
+      "grund": "Dynamischer Stop-Loss"
+    },
+    {
+      "zeit": "2026-12-29T10:54:23.569746+00:00",
+      "anlage": "Nvidia",
+      "aktion": "VERKAUF",
+      "kurs": 132.83999633789062,
+      "betrag": 100.51,
       "grund": "Dynamischer Stop-Loss"
     }
   ],
@@ -2082,22 +2087,26 @@
     {
       "zeit": "2026-12-29T09:54:38.919946+00:00",
       "wert": 498.39
+    },
+    {
+      "zeit": "2026-12-29T10:54:23.569746+00:00",
+      "wert": 497.01
     }
   ],
   "kurse": {
-    "Bitcoin": 45522.359375,
-    "Ethereum": 1458.3399658203125,
-    "Apple": 321.3999938964844,
-    "Microsoft": 434.8999938964844,
-    "Nvidia": 133.1999969482422
+    "Bitcoin": 45267.98046875,
+    "Ethereum": 1452.75,
+    "Apple": 321.54998779296875,
+    "Microsoft": 434.45001220703125,
+    "Nvidia": 132.83999633789062
   },
   "stopp": false,
   "hoch": 509.55757273783433,
-  "aktualisiert": "2026-12-29T09:54:38.919946+00:00",
+  "aktualisiert": "2026-12-29T10:54:23.569746+00:00",
   "signale": {
     "Apple": "Beobachten - Trendfilter",
-    "Microsoft": "Aufwaertstrend",
-    "Nvidia": "Aufwaertstrend",
+    "Microsoft": "Dynamischer Stop-Loss",
+    "Nvidia": "Dynamischer Stop-Loss",
     "Bitcoin": "Beobachten - Trendfilter",
     "Ethereum": "Beobachten - Trendfilter"
   }
