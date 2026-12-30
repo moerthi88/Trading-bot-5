@@ -14,7 +14,7 @@
     "Apple": {
       "menge": 0.2988307362306121,
       "einstieg": 323.0,
-      "stop": 321.9321071079799
+      "stop": 322.4071132114955
     }
   },
   "transaktionen": [
@@ -2287,21 +2287,25 @@
     {
       "zeit": "2026-12-30T11:19:36.437652+00:00",
       "wert": 492.26
+    },
+    {
+      "zeit": "2026-12-30T12:00:02.379849+00:00",
+      "wert": 492.32
     }
   ],
   "kurse": {
-    "Bitcoin": 45901.69921875,
-    "Ethereum": 1486.530029296875,
-    "Apple": 322.79998779296875,
+    "Bitcoin": 45859.26171875,
+    "Ethereum": 1488.3699951171875,
+    "Apple": 322.8999938964844,
     "Microsoft": 435.20001220703125,
-    "Nvidia": 132.25999450683594
+    "Nvidia": 132.5
   },
   "stopp": false,
   "hoch": 509.55757273783433,
-  "aktualisiert": "2026-12-30T11:19:36.437652+00:00",
+  "aktualisiert": "2026-12-30T12:00:02.379849+00:00",
   "signale": {
     "Apple": "Aufwaertstrend",
-    "Microsoft": "Aufwaertstrend",
+    "Microsoft": "Markt geschlossen / Daten alt",
     "Nvidia": "Aufwaertstrend",
     "Bitcoin": "Aufwaertstrend",
     "Ethereum": "Aufwaertstrend"
