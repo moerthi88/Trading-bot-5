@@ -2307,23 +2307,27 @@
     {
       "zeit": "2026-12-30T15:52:13.319225+00:00",
       "wert": 491.75
+    },
+    {
+      "zeit": "2026-12-30T16:35:54.859994+00:00",
+      "wert": 492.54
     }
   ],
   "kurse": {
-    "Bitcoin": 45836.05078125,
-    "Ethereum": 1480.2099609375,
+    "Bitcoin": 46021.7890625,
+    "Ethereum": 1485.8800048828125,
     "Apple": 323.0,
     "Microsoft": 435.79998779296875,
     "Nvidia": 132.60000610351562
   },
   "stopp": false,
   "hoch": 509.55757273783433,
-  "aktualisiert": "2026-12-30T15:52:13.319225+00:00",
+  "aktualisiert": "2026-12-30T16:35:54.859994+00:00",
   "signale": {
     "Apple": "Markt geschlossen / Daten alt",
     "Microsoft": "Markt geschlossen / Daten alt",
     "Nvidia": "Markt geschlossen / Daten alt",
-    "Bitcoin": "Beobachten - Trendfilter",
+    "Bitcoin": "Aufwaertstrend",
     "Ethereum": "Beobachten - Trendfilter"
   }
 }
